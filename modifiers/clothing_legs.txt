@@ -1,0 +1,4 @@
+(color) pants
+jeans pants
+(color) shorts
+(color) skirt

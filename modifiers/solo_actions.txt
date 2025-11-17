@@ -1,0 +1,6 @@
+posing
+swimming
+running
+eating a (object)
+holding a (object)
+riding a (object)

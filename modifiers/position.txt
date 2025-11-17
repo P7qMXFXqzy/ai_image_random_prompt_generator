@@ -1,0 +1,5 @@
+standing, sitting, kneeling, lying down, suspended, on all fours
+none, arched
+none, arms up, arms behind back, crossed arms, hand on stomach, hand on head, hand on forehead, hand on chest, hand on breast
+none, one leg up
+none, restrained, cuffed

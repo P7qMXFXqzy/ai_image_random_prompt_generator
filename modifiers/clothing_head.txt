@@ -1,0 +1,3 @@
+none, (color) cowboy hat, (color) fedora hat, (color) helmet, (color) headband, (color) bandana
+none, (color) earrings, (color) hoop earrings, (color) pearl earrings
+none, (color) choker, (color) leash

@@ -1,0 +1,7 @@
+dark-(color) background, grass field, bedroom, prison, sewer, underwater, beach, alley
+none, fire
+none, rain, water
+none, flood
+none, thunder
+none, trash
+none, day, night

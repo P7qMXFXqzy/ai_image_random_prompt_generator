@@ -1,0 +1,4 @@
+1 (animal)
+none, cute
+(color) fur, (color) & (color) fur
+none, skinny

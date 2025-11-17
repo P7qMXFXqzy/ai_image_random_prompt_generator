@@ -1,0 +1,5 @@
+use headwear = n
+use handwear = n
+always exposure = y
+quantity of characters = 0
+always use popular characters = n

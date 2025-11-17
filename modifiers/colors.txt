@@ -1,0 +1,16 @@
+black
+gray
+silver
+white
+red
+orange
+brown
+yellow
+golden
+green
+cyan
+blue
+purple
+pink
+denim
+rainbow

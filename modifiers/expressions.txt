@@ -1,0 +1,8 @@
+happy
+neutral
+nonchalant
+surprised
+shocked
+angry
+sad
+smug

@@ -1,0 +1,9 @@
+dog
+cat
+fox
+wolf
+mouse
+hedgehog
+pony
+horse
+bat

@@ -1,0 +1,5 @@
+none, torn clothes
+none, exposed shoulders
+none, exposed midriff
+none, navel
+none, exposed thighs

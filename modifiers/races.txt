@@ -1,0 +1,4 @@
+human
+furry
+animal
+animal human

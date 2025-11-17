@@ -1,0 +1,2 @@
+(color) gloves
+(color) ring

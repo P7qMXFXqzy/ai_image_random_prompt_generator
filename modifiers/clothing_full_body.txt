@@ -1,0 +1,6 @@
+(color) suit
+(color) spandex suit
+(color) dress
+(color) swimsuit
+(color) gi
+(color) armor

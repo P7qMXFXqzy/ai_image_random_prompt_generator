@@ -1,0 +1,7 @@
+(color) car
+teddy
+hamburger
+pistol
+skate
+cake
+(animal)

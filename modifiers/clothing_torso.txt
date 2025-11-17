@@ -1,0 +1,5 @@
+(color) shirt
+(color) crop top
+(color) tanktop
+(color) jacket
+(color) hoodie
